@@ -1,0 +1,17 @@
+# 기획 단계에서 별도 관리하는 프로토타입 — 이 repo 범위 아님
+userfiles/창업/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 에디터
+.vscode/
+.idea/
+*.swp
+
+# 향후 대비
+node_modules/
+.env
+.env.local
+*.log
